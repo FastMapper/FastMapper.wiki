@@ -12,11 +12,8 @@ The latest builds can be found at [NuGet](https://www.nuget.org/packages/FastMap
 * [[Flattening]]
 * [[List and Arrays]]
 * [[Nested Mappings]]
-* [[Complex Model]]
-* [[Type Adapter Configuration]]
+* Type Adapter Configuration
    * [[Ignore Member]]
    * [[Custom Mapping]]
    * [[MaxDepth]] (Solution for StackOverflowException)
 * [[Queryable Extensions]]
-* [[Benchmark - FastMapper vs AutoMapper vs Value Injecter Performance Comparison]]
-* [[Benchmark - FastMapper vs AutoMapper Complex Model Performance Comparison]]
