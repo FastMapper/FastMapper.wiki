@@ -1,4 +1,4 @@
-# Ignore Member (Type Adapter Configuration)
+# Ignore Member 
 
 ####Domain & DTOs
 
